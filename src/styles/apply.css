@@ -1,0 +1,57 @@
+.apply-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  background: #f1f5f9;
+  min-height: 90vh;
+}
+
+.apply-card {
+  background: white;
+  padding: 30px;
+  width: 400px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.apply-card h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.apply-card label {
+  font-weight: 500;
+  display: block;
+  margin-top: 10px;
+}
+
+.apply-card input,
+.apply-card select,
+.apply-card textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.apply-card textarea {
+  resize: none;
+  height: 80px;
+}
+
+.apply-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background: #6366f1;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.apply-btn:hover {
+  background: #4f46e5;
+}
